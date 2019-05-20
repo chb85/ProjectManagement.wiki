@@ -14,5 +14,9 @@ https://online.visual-paradigm.com/w/stwaxoin/diagrams.jsp#diagramlist:proj=0
 # Loggin with NLog
 For configuring NLog see documentation: [NLog documentation (Configuration)](https://github.com/NLog/NLog/wiki/Configuration-file#configuration-file-locations).
 
+# Testing
+[In memory test server ](https://devblogs.microsoft.com/aspnet/testing-asp-net-core-mvc-web-apps-in-memory/)
+
+
 
  
